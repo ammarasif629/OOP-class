@@ -1,0 +1,4 @@
+﻿Build started at 11:13 AM...
+1>------ Build started: Project: OOP class 1, Configuration: Debug x64 ------
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 11:13 AM and took 02.282 seconds ==========
